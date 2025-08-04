@@ -1,0 +1,56 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <div class="container">
+        <h1>Password-Generator</h1>
+        <div class="container-rand-pass">
+            <h1>Generate a <br><span><u>Random Password</u></span></h1>
+    <div class="display">
+        <input type="text" id="password" placeholder="password" aria-label="Generated password" readonly>
+        <i class="fa-solid fa-clipboard" id="copy" title="Copy to clipboard" role="button" tabindex="0"></i>
+    </div>
+    <div aria-live="polite" aria-atomic="true" class="sr-only" id="copy-status"></div>
+            <button id="btn">Generate</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Password Generator</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1><i class="fa-solid fa-key"></i> Password Generator</h1>
+    <div class="generator">
+      <p>Generate a <span>Random Password</span></p>
+      <div class="display">
+        <input type="text" id="password" placeholder="Your password will appear here" readonly />
+        <button id="copy" title="Copy to clipboard"><i class="fa-solid fa-clipboard"></i></button>
+      </div>
+      <button id="btn">Generate Password</button>
+      <div class="status" id="copy-status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

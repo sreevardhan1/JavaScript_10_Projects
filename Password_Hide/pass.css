@@ -1,0 +1,147 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: linear-gradient(90deg, rgba(244, 25, 101, 0.867) ,rgba(251, 202, 98, 0.867));
+}
+
+.input-box{
+    background: #fff;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin: 150px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 1px solid #ff69b4;
+    animation: lightFade 1.5s ease forwards;
+}
+
+@keyframes lightFade {
+    0% {
+        box-shadow: 0 0 20px 5px rgba(255, 105, 180, 0.7);
+    }
+    100% {
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+}
+
+.input-box input{
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    font-size: 24px;
+    color: #e35353;
+    background: transparent;
+}
+
+.input-box input:focus {
+    border-bottom: 2px solid #f62c6c;
+    transition: border-color 0.3s ease;
+}
+
+.input-box i{
+    font-size: 24px;
+    color: #f86db3;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: color 0.3s ease;
+}
+
+.input-box i:hover {
+    color: #e91e63;
+} */
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(90deg, #f72585, #fcbf49);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+.title {
+  font-size: 1.6rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.input-box input {
+  flex: 1;
+  font-size: 1.1rem;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #d63384;
+  padding: 10px 5px;
+}
+
+.input-box input::placeholder {
+  color: #ccc;
+}
+
+.input-box i {
+  font-size: 1.2rem;
+  color: #f06292;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.input-box i:hover {
+  transform: scale(1.1);
+  color: #e91e63;
+}
+
+.tip {
+  font-size: 0.9rem;
+  color: #fff;
+  margin-top: 15px;
+  font-style: italic;
+}
+
+.tip i {
+  color: #ffee58;
+  margin-right: 5px;
+}
+
+/* Fix possible unwanted arrows or pseudo-elements */
+input::-webkit-credentials-auto-fill-button {
+  visibility: hidden;
+  display: none !important;
+}
+
+

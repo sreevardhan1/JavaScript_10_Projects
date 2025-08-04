@@ -1,0 +1,245 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(to top right,#f83434,#140101,#b029ee);
+    color:#fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 700px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px 40px;
+}
+
+.container h1{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.container h1 span{
+    color: rgb(235, 89, 21);
+    border-radius: 4px;
+    text-align: center;
+}
+
+.container-rand-pass{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.container-rand-pass h1 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.display{
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    background: #fff;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.display input{
+    width: 100%;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 20px;
+    flex: 1;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: border-color 0.3s ease;
+}
+
+.display input:focus {
+    border-color: rgb(94, 197, 249);
+    box-shadow: 0 0 5px rgb(118, 232, 247);
+}
+
+.container button{
+    border: 0;
+    outline: 0;
+    background: rgb(33, 222, 140);
+    color: #fff;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 16px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.container button:hover {
+    background-color: #4cb6dc;
+    transform: scale(1.05);
+}
+
+.container button:active {
+    background-color: #3d2cf4;
+    transform: scale(0.95);
+}
+
+/* Responsive layout */
+/*
+@media (max-width: 600px) {
+    .container-rand-pass {
+        margin: 0 10px;
+    }
+    .container button {
+        width: 100%;
+        font-size: 20px;
+        padding: 14px 0;
+    }
+    .display {
+        flex-direction: column;
+        padding: 15px;
+    }
+    .display input {
+        margin-bottom: 10px;
+        font-size: 18px;
+    }
+}
+    */
+
+/* Visually hidden class for screen readers */
+/*
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    border: 0;
+}
+    */
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #76a0ed, #43d8f3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #eee;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.container h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #c8f54d;
+}
+
+.generator p {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.generator span {
+  color: #ff9800;
+  text-decoration: underline;
+}
+
+.display {
+  display: flex;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.display input {
+  border: none;
+  padding: 10px;
+  font-size: 1rem;
+  flex: 1;
+  color: #333;
+}
+
+.display input:focus {
+  outline: none;
+}
+
+.display button {
+  background: #f3f723;
+  border: none;
+  padding: 0 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+  color: #333;
+}
+
+.display button:hover {
+  background: #ffb82b;
+}
+
+#btn {
+  background: #1cf8d0;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#btn:hover {
+  background: #f2250a;
+  transform: scale(1.05);
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #80d8ff;
+}

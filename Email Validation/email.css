@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    background: linear-gradient(195deg, #8d4df4, #f7832b, #42d5f7);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    background-color: #484747;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 25px 25px 30px rgba(37, 37, 37, 0.611);
+    color: #f5f4f4;
+    width: 400px;
+    animation: fadeIn 1s ease;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+label {
+    font-weight: 500;
+    margin-bottom: 8px;
+    display: block;
+}
+.input-group {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+input[type="email"] {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #d1d3d4;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border 0.3s;
+}
+#icon {
+    position: absolute;
+    right: 10px;
+    font-size: 1.2rem;
+}
+#error-msg {
+    color: #fe1d47;
+    font-size: 0.85rem;
+    margin-top: 8px;
+    display: none;
+}
